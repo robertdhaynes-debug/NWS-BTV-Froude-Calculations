@@ -26,3 +26,18 @@ from scripts.rrfs_froudecalc import run
 
 results = run(output_dir="reports")
 ```
+
+## Scheduled public data feed
+
+The `Publish Froude reports` GitHub Actions workflow runs at 01:00, 07:00,
+13:00, and 19:00 UTC and can also be started manually from the Actions tab.
+Each successful run deploys the HTML reports and `latest.json` to GitHub Pages.
+The JSON feed includes the selected model cycle, generation time, and results
+grouped by model and sector (including `Combined_Greens`).
+
+Enable GitHub Pages for this repository with **Settings → Pages → Build and
+deployment → Source: GitHub Actions**. The feed will be available at
+`https://robertdhaynes-debug.github.io/NWS-BTV-Froude-Calculations/latest.json`
+after the first successful workflow run. The repository is private, so confirm
+that your GitHub plan permits public Pages publishing from a private repository.
+Anyone who can reach the Pages URL will be able to read the generated data.

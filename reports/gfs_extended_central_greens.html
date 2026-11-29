@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>GFS_0p25 Froude Number - Central Greens</title>
+    <style>
+        body { font-family: monospace; background-color: #f7f9fa; color: #111; padding: 20px; }
+        pre { background: #fff; border: 1px solid #ccc; padding: 15px; border-radius: 4px; overflow-x: auto; }
+        .header { font-weight: bold; margin-bottom: 10px; }
+        .summary-box { background-color: #e6f7ff; border: 1px solid #91d5ff; padding: 12px; border-radius: 4px; font-weight: bold; margin: 15px 0; font-size: 1.1em; }
+        .legend { margin-top: 20px; border-top: 1px dashed #aaa; padding-top: 10px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        Model Run: GFS_0p25 (2026-11-29 06:00Z) - Sector: Central Greens<br>
+        Using 925mb to 850mb layer, assuming Greens are orthogonal to 90/270 degree winds
+    </div>
+    <pre>Day  Date Time Frd# DDFF RH% 700_RH% 850T_(C) QPF_(in)
+Sun 11/29  06Z 0.65 2818  99      92     -2.5     0.00
+Sun 11/29  09Z 0.58 2815  98      33     -1.9     0.01
+Sun 11/29  12Z 0.68 2916  88      35     -2.6     0.01
+Sun 11/29  15Z 0.50 2812  89      37     -1.7     0.00
+Sun 11/29  18Z 0.47 2411  95      14     -1.8     0.00
+Sun 11/29  21Z 0.23 2409  77      14      1.7     0.00
+Mon 11/30  00Z 0.23 2115  72      54      2.1     0.00
+Mon 11/30  03Z 0.07 1917  65      91      2.9     0.00
+Mon 11/30  06Z 0.01 1821  70      61      2.3     0.00
+Mon 11/30  09Z 0.09 1828  94      97      0.2     0.02
+Mon 11/30  12Z 0.21 1727  96      98      0.7     0.18
+Mon 11/30  15Z 0.33 2022  99      96      3.1     0.12
+Mon 11/30  18Z 1.10 2624  96      91      1.5     0.16
+Mon 11/30  21Z 1.45 3035  98      56     -2.7     0.03
+Tue 12/01  00Z 1.61 3036  95       3     -6.1     0.03
+Tue 12/01  03Z 2.00 3133  92       4     -8.9     0.00
+Tue 12/01  06Z 1.12 3129  90       7     -9.8     0.00
+Tue 12/01  09Z 0.71 3226  84      11     -9.6     0.00
+Tue 12/01  12Z 0.49 3221  83      12     -9.7     0.00
+Tue 12/01  15Z 0.53 3218  75      13    -10.0     0.00
+Tue 12/01  18Z 0.64 3115  64      22     -9.1     0.00
+Tue 12/01  21Z 0.42 3114  51      37     -6.9     0.00
+Wed 12/02  00Z 0.27 3112  44      48     -5.5     0.00
+Wed 12/02  03Z 0.20 2907  37      34     -4.5     0.00
+Wed 12/02  06Z 0.18 2606  37      70     -3.6     0.00
+Wed 12/02  09Z 0.16 2506  29      59     -2.0     0.00
+Wed 12/02  12Z 0.18 2308  27      71     -1.6     0.00
+Wed 12/02  15Z 0.20 2211  31      42     -1.4     0.00
+Wed 12/02  18Z 0.25 2212  43      46     -1.1     0.00</pre>
+    <div class="summary-box">
+        Sector total areal avg QPF: 0.56 inches.
+    </div>
+    <div class="legend">
+        <strong>Legend:</strong><br>
+        Froude &lt; 0.5: subcritical and blocked; upslope precipitation can favor the Champlain Valley and western slopes.<br>
+        Froude 0.5-1: slow or blocked flow; upslope precipitation favors slopes immediately upwind of the crest.<br>
+        Froude 1-2: critical flow; mountain waves and downslope winds are possible.<br>
+        Froude &gt; 2: supercritical and unblocked; persistent upslope snow is less favored.<br><br>
+        RH 925-850 mb &gt; 90% supports upslope precipitation; 700 mb RH &gt; 70% favors upslope snow,<br>
+        and 700 mb RH &gt; 90% can support greater upslope snow amounts.<br><br>
+        Westerly upslope snow ratios from 850 mb temperature: above -11 C: 10-15:1;<br>
+        -11 to -15 C: 25-35:1; below -15 C: 15-20:1.<br>
+        DDFF is wind direction (rounded to the nearest 10 degrees) and speed in knots.
+    </div>
+</body>
+</html>

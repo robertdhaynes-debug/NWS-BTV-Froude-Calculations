@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -446,6 +447,22 @@ def run(
                 selected_cycle,
                 report_dir / f"{config['report_prefix']}_combined_greens.html",
             )
+
+    published_results = {
+        model_key: {
+            **model_results,
+            "Combined_Greens": generate_combined_results(model_results),
+        }
+        for model_key, model_results in results.items()
+    }
+    data = {
+        "cycle": selected_cycle,
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "models": published_results,
+    }
+    data_path = report_dir / "latest.json"
+    data_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+    LOGGER.info("Wrote data feed: %s", data_path)
 
     return results
 
