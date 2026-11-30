@@ -31,5 +31,6 @@ results = run(output_dir="reports")
 
 The `Generate Froude reports` GitHub Actions workflow runs at 01:00, 07:00,
 13:00, and 19:00 UTC and can also be started manually from the Actions tab.
-Each run generates the HTML reports and `latest.json` in `reports/`. The
-workflow does not publish or retain these generated files after the run ends.
+Each run generates the HTML reports and `latest.json` in `reports/` and commits
+any changes back to the repository. This stores the generated files in GitHub;
+it does not publish them as a website.
