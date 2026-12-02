@@ -5,6 +5,10 @@ on:
     - cron: "0 1,7,13,19 * * *"
   workflow_dispatch:
 
+concurrency:
+  group: generate-froude-reports-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
   pages: write
@@ -19,6 +23,11 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Update branch before generating
+        run: git pull --ff-only origin "$GITHUB_REF_NAME"
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -42,7 +51,17 @@ jobs:
             echo "No report changes to commit."
           else
             git commit -m "Update generated Froude reports"
-            git push
+            for attempt in 1 2 3; do
+              if git push origin "HEAD:$GITHUB_REF_NAME"; then
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                echo "Failed to push report updates after 3 attempts."
+                exit 1
+              fi
+              git fetch origin "$GITHUB_REF_NAME"
+              git rebase "origin/$GITHUB_REF_NAME"
+            done
           fi
 
       - name: Configure GitHub Pages

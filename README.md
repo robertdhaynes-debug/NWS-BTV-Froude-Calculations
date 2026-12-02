@@ -33,8 +33,13 @@ The `Generate Froude reports` GitHub Actions workflow runs at 01:00, 07:00,
 13:00, and 19:00 UTC and can also be started manually from the Actions tab.
 Each run generates the HTML reports and `latest.json` in `reports/`, commits
 any changes back to the repository, and publishes the contents of `reports/`
-with GitHub Pages. Set the repository's Pages source to **GitHub Actions** in
-Settings → Pages. After the first successful deployment, the RRFS Central
-Greens report is available at:
+with GitHub Pages. Runs are serialized, and the workflow rebases its report
+commit if the branch advances before it can push. When your local `main` falls
+behind these automated report commits, update it with
+`git pull --rebase origin main`.
+
+Set the repository's Pages source to **GitHub Actions** in Settings → Pages.
+After the first successful deployment, the RRFS Central Greens report is
+available at:
 
 `https://robertdhaynes-debug.github.io/NWS-BTV-Froude-Calculations/rrfs_hourly_central_greens.html`
