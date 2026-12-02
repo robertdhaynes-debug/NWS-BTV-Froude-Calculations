@@ -29,8 +29,8 @@ results = run(output_dir="reports")
 
 ## Scheduled report generation
 
-The `Generate Froude reports` GitHub Actions workflow runs at 03:00, 09:00,
-15:00, and 21:00 UTC and can also be started manually from the Actions tab.
+The `Generate Froude reports` GitHub Actions workflow runs at 05:00, 11:00,
+17:00, and 23:00 UTC and can also be started manually from the Actions tab.
 Each run generates the HTML reports and `latest.json` in `reports/`, commits
 any changes back to the repository, and publishes the contents of `reports/`
 with GitHub Pages. Runs are serialized, and the workflow rebases its report
