@@ -39,7 +39,10 @@ behind these automated report commits, update it with
 `git pull --rebase origin main`.
 
 Set the repository's Pages source to **GitHub Actions** in Settings → Pages.
-After the first successful deployment, the RRFS Central Greens report is
-available at:
+After the first successful deployment, the report index is available at:
+
+`https://robertdhaynes-debug.github.io/NWS-BTV-Froude-Calculations/`
+
+The RRFS Central Greens report is also available directly at:
 
 `https://robertdhaynes-debug.github.io/NWS-BTV-Froude-Calculations/rrfs_hourly_central_greens.html`
