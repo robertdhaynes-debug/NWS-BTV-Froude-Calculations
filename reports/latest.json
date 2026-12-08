@@ -1,6 +1,10 @@
 {
   "cycle": "2026-12-08 06:00",
+<<<<<<< HEAD
   "generated_at_utc": "2026-12-08T12:13:14.196044+00:00",
+=======
+  "generated_at_utc": "2026-12-08T14:46:04.387041+00:00",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
   "models": {
     "rrfs": {
       "Northern_Greens": [
@@ -8,7 +12,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "06Z",
+<<<<<<< HEAD
           "Frd#": "4.00",
+=======
+          "Frd#": "3.92",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2736",
           "RH%": "77",
           "700_RH%": "26",
@@ -19,7 +27,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "07Z",
+<<<<<<< HEAD
           "Frd#": "5.22",
+=======
+          "Frd#": "5.12",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2739",
           "RH%": "75",
           "700_RH%": "29",
@@ -30,7 +42,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "08Z",
+<<<<<<< HEAD
           "Frd#": "4.00",
+=======
+          "Frd#": "3.92",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2738",
           "RH%": "76",
           "700_RH%": "25",
@@ -41,7 +57,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "09Z",
+<<<<<<< HEAD
           "Frd#": "3.81",
+=======
+          "Frd#": "3.73",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2838",
           "RH%": "77",
           "700_RH%": "20",
@@ -52,7 +72,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "10Z",
+<<<<<<< HEAD
           "Frd#": "2.76",
+=======
+          "Frd#": "2.71",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2836",
           "RH%": "74",
           "700_RH%": "16",
@@ -63,7 +87,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "11Z",
+<<<<<<< HEAD
           "Frd#": "2.34",
+=======
+          "Frd#": "2.29",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2835",
           "RH%": "73",
           "700_RH%": "18",
@@ -74,7 +102,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "12Z",
+<<<<<<< HEAD
           "Frd#": "1.92",
+=======
+          "Frd#": "1.89",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2834",
           "RH%": "70",
           "700_RH%": "26",
@@ -85,7 +117,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "13Z",
+<<<<<<< HEAD
           "Frd#": "1.54",
+=======
+          "Frd#": "1.51",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2832",
           "RH%": "65",
           "700_RH%": "44",
@@ -96,7 +132,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "14Z",
+<<<<<<< HEAD
           "Frd#": "1.39",
+=======
+          "Frd#": "1.37",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2729",
           "RH%": "65",
           "700_RH%": "62",
@@ -107,7 +147,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "15Z",
+<<<<<<< HEAD
           "Frd#": "1.49",
+=======
+          "Frd#": "1.46",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2728",
           "RH%": "71",
           "700_RH%": "71",
@@ -118,7 +162,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "16Z",
+<<<<<<< HEAD
           "Frd#": "1.88",
+=======
+          "Frd#": "1.85",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2727",
           "RH%": "83",
           "700_RH%": "65",
@@ -129,7 +177,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "17Z",
+<<<<<<< HEAD
           "Frd#": "1.95",
+=======
+          "Frd#": "1.92",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2626",
           "RH%": "86",
           "700_RH%": "50",
@@ -140,7 +192,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "18Z",
+<<<<<<< HEAD
           "Frd#": "2.13",
+=======
+          "Frd#": "2.09",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2626",
           "RH%": "89",
           "700_RH%": "47",
@@ -151,7 +207,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "19Z",
+<<<<<<< HEAD
           "Frd#": "2.19",
+=======
+          "Frd#": "2.15",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2625",
           "RH%": "91",
           "700_RH%": "46",
@@ -162,7 +222,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "20Z",
+<<<<<<< HEAD
           "Frd#": "1.46",
+=======
+          "Frd#": "1.44",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2624",
           "RH%": "93",
           "700_RH%": "47",
@@ -173,7 +237,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "21Z",
+<<<<<<< HEAD
           "Frd#": "1.32",
+=======
+          "Frd#": "1.30",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2624",
           "RH%": "94",
           "700_RH%": "42",
@@ -184,7 +252,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "22Z",
+<<<<<<< HEAD
           "Frd#": "1.35",
+=======
+          "Frd#": "1.33",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2624",
           "RH%": "92",
           "700_RH%": "37",
@@ -194,8 +266,15 @@
         {
           "Day": "Tue",
           "Date": "12/08",
+<<<<<<< HEAD
           "Time": "23Z",
           "Frd#": "1.47",
+          "DDFF": "2624",
+          "RH%": "90",
+          "700_RH%": "42",
+=======
+          "Time": "23Z",
+          "Frd#": "1.45",
           "DDFF": "2624",
           "RH%": "90",
           "700_RH%": "42",
@@ -203,6 +282,305 @@
           "QPF_(in)": "0.00"
         },
         {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "00Z",
+          "Frd#": "1.09",
+          "DDFF": "2524",
+          "RH%": "95",
+          "700_RH%": "45",
+          "850T_(C)": "-6.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "01Z",
+          "Frd#": "1.18",
+          "DDFF": "2525",
+          "RH%": "90",
+          "700_RH%": "44",
+          "850T_(C)": "-6.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "02Z",
+          "Frd#": "1.42",
+          "DDFF": "2626",
+          "RH%": "90",
+          "700_RH%": "44",
+          "850T_(C)": "-6.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "03Z",
+          "Frd#": "1.07",
+          "DDFF": "2622",
+          "RH%": "94",
+          "700_RH%": "50",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "04Z",
+          "Frd#": "0.90",
+          "DDFF": "2619",
+          "RH%": "97",
+          "700_RH%": "49",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "05Z",
+          "Frd#": "1.02",
+          "DDFF": "2619",
+          "RH%": "93",
+          "700_RH%": "45",
+          "850T_(C)": "-6.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "06Z",
+          "Frd#": "1.07",
+          "DDFF": "2617",
+          "RH%": "89",
+          "700_RH%": "44",
+          "850T_(C)": "-7.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "07Z",
+          "Frd#": "0.81",
+          "DDFF": "2615",
+          "RH%": "87",
+          "700_RH%": "41",
+          "850T_(C)": "-6.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "08Z",
+          "Frd#": "0.81",
+          "DDFF": "2516",
+          "RH%": "92",
+          "700_RH%": "36",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "09Z",
+          "Frd#": "0.85",
+          "DDFF": "2518",
+          "RH%": "97",
+          "700_RH%": "34",
+          "850T_(C)": "-6.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "10Z",
+          "Frd#": "0.90",
+          "DDFF": "2520",
+          "RH%": "97",
+          "700_RH%": "40",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "11Z",
+          "Frd#": "0.97",
+          "DDFF": "2621",
+          "RH%": "96",
+          "700_RH%": "44",
+          "850T_(C)": "-6.3",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "12Z",
+          "Frd#": "0.99",
+          "DDFF": "2622",
+          "RH%": "98",
+          "700_RH%": "52",
+          "850T_(C)": "-6.2",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "13Z",
+          "Frd#": "0.95",
+          "DDFF": "2722",
+          "RH%": "99",
+          "700_RH%": "53",
+          "850T_(C)": "-6.5",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "14Z",
+          "Frd#": "0.79",
+          "DDFF": "2820",
+          "RH%": "98",
+          "700_RH%": "63",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "15Z",
+          "Frd#": "0.81",
+          "DDFF": "2921",
+          "RH%": "93",
+          "700_RH%": "44",
+          "850T_(C)": "-7.4",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "16Z",
+          "Frd#": "0.84",
+          "DDFF": "2923",
+          "RH%": "91",
+          "700_RH%": "39",
+          "850T_(C)": "-8.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "17Z",
+          "Frd#": "0.79",
+          "DDFF": "2921",
+          "RH%": "89",
+          "700_RH%": "35",
+          "850T_(C)": "-8.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "18Z",
+          "Frd#": "0.79",
+          "DDFF": "2819",
+          "RH%": "85",
+          "700_RH%": "29",
+          "850T_(C)": "-8.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "19Z",
+          "Frd#": "0.80",
+          "DDFF": "2818",
+          "RH%": "83",
+          "700_RH%": "20",
+          "850T_(C)": "-8.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "20Z",
+          "Frd#": "0.84",
+          "DDFF": "2818",
+          "RH%": "83",
+          "700_RH%": "10",
+          "850T_(C)": "-8.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "21Z",
+          "Frd#": "0.92",
+          "DDFF": "2718",
+          "RH%": "85",
+          "700_RH%": "9",
+          "850T_(C)": "-8.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "22Z",
+          "Frd#": "0.95",
+          "DDFF": "2719",
+          "RH%": "89",
+          "700_RH%": "14",
+          "850T_(C)": "-7.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "23Z",
+          "Frd#": "1.12",
+          "DDFF": "2620",
+          "RH%": "91",
+          "700_RH%": "16",
+          "850T_(C)": "-7.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "00Z",
+          "Frd#": "1.05",
+          "DDFF": "2620",
+          "RH%": "93",
+          "700_RH%": "13",
+          "850T_(C)": "-7.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "01Z",
+          "Frd#": "1.07",
+          "DDFF": "2620",
+          "RH%": "94",
+          "700_RH%": "11",
+          "850T_(C)": "-7.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "02Z",
+          "Frd#": "1.06",
+          "DDFF": "2619",
+          "RH%": "95",
+          "700_RH%": "9",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
+          "850T_(C)": "-7.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+<<<<<<< HEAD
           "Day": "Wed",
           "Date": "12/09",
           "Time": "00Z",
@@ -276,10 +654,31 @@
           "DDFF": "2617",
           "RH%": "89",
           "700_RH%": "44",
+=======
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "03Z",
+          "Frd#": "1.00",
+          "DDFF": "2717",
+          "RH%": "95",
+          "700_RH%": "10",
+          "850T_(C)": "-7.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "04Z",
+          "Frd#": "0.76",
+          "DDFF": "2615",
+          "RH%": "93",
+          "700_RH%": "9",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "850T_(C)": "-7.1",
           "QPF_(in)": "0.00"
         },
         {
+<<<<<<< HEAD
           "Day": "Wed",
           "Date": "12/09",
           "Time": "07Z",
@@ -526,15 +925,36 @@
           "Date": "12/10",
           "Time": "05Z",
           "Frd#": "0.59",
+=======
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "05Z",
+          "Frd#": "0.58",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2614",
           "RH%": "92",
           "700_RH%": "9",
           "850T_(C)": "-6.7",
+<<<<<<< HEAD
+=======
           "QPF_(in)": "0.00"
         },
         {
           "Day": "Thu",
           "Date": "12/10",
+          "Time": "06Z",
+          "Frd#": "0.44",
+          "DDFF": "2512",
+          "RH%": "88",
+          "700_RH%": "8",
+          "850T_(C)": "-6.1",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+<<<<<<< HEAD
           "Time": "06Z",
           "Frd#": "0.45",
           "DDFF": "2512",
@@ -548,6 +968,10 @@
           "Date": "12/10",
           "Time": "07Z",
           "Frd#": "0.33",
+=======
+          "Time": "07Z",
+          "Frd#": "0.32",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2511",
           "RH%": "76",
           "700_RH%": "8",
@@ -558,7 +982,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "08Z",
+<<<<<<< HEAD
           "Frd#": "0.32",
+=======
+          "Frd#": "0.31",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2512",
           "RH%": "71",
           "700_RH%": "8",
@@ -569,7 +997,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "09Z",
+<<<<<<< HEAD
           "Frd#": "0.37",
+=======
+          "Frd#": "0.36",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2512",
           "RH%": "78",
           "700_RH%": "8",
@@ -591,7 +1023,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "11Z",
+<<<<<<< HEAD
           "Frd#": "0.28",
+=======
+          "Frd#": "0.27",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2410",
           "RH%": "79",
           "700_RH%": "8",
@@ -624,7 +1060,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "14Z",
+<<<<<<< HEAD
           "Frd#": "0.17",
+=======
+          "Frd#": "0.16",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2111",
           "RH%": "74",
           "700_RH%": "7",
@@ -681,7 +1121,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "06Z",
+<<<<<<< HEAD
           "Frd#": "6.52",
+=======
+          "Frd#": "6.39",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2835",
           "RH%": "75",
           "700_RH%": "16",
@@ -692,7 +1136,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "07Z",
+<<<<<<< HEAD
           "Frd#": "4.15",
+=======
+          "Frd#": "4.07",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2837",
           "RH%": "76",
           "700_RH%": "13",
@@ -703,7 +1151,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "08Z",
+<<<<<<< HEAD
           "Frd#": "3.38",
+=======
+          "Frd#": "3.32",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2836",
           "RH%": "74",
           "700_RH%": "11",
@@ -714,7 +1166,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "09Z",
+<<<<<<< HEAD
           "Frd#": "3.53",
+=======
+          "Frd#": "3.46",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2835",
           "RH%": "76",
           "700_RH%": "9",
@@ -725,7 +1181,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "10Z",
+<<<<<<< HEAD
           "Frd#": "3.22",
+=======
+          "Frd#": "3.16",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2833",
           "RH%": "78",
           "700_RH%": "9",
@@ -736,7 +1196,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "11Z",
+<<<<<<< HEAD
           "Frd#": "2.91",
+=======
+          "Frd#": "2.85",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2834",
           "RH%": "80",
           "700_RH%": "19",
@@ -747,7 +1211,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "12Z",
+<<<<<<< HEAD
           "Frd#": "2.50",
+=======
+          "Frd#": "2.45",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2833",
           "RH%": "78",
           "700_RH%": "33",
@@ -758,7 +1226,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "13Z",
+<<<<<<< HEAD
           "Frd#": "2.01",
+=======
+          "Frd#": "1.97",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2830",
           "RH%": "76",
           "700_RH%": "54",
@@ -769,7 +1241,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "14Z",
+<<<<<<< HEAD
           "Frd#": "1.76",
+=======
+          "Frd#": "1.73",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2829",
           "RH%": "76",
           "700_RH%": "60",
@@ -780,7 +1256,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "15Z",
+<<<<<<< HEAD
           "Frd#": "1.74",
+=======
+          "Frd#": "1.70",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2726",
           "RH%": "79",
           "700_RH%": "68",
@@ -791,7 +1271,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "16Z",
+<<<<<<< HEAD
           "Frd#": "1.82",
+=======
+          "Frd#": "1.79",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2724",
           "RH%": "82",
           "700_RH%": "57",
@@ -802,7 +1286,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "17Z",
+<<<<<<< HEAD
           "Frd#": "1.78",
+=======
+          "Frd#": "1.75",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2723",
           "RH%": "83",
           "700_RH%": "44",
@@ -813,7 +1301,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "18Z",
+<<<<<<< HEAD
           "Frd#": "1.78",
+=======
+          "Frd#": "1.74",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2720",
           "RH%": "87",
           "700_RH%": "40",
@@ -824,7 +1316,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "19Z",
+<<<<<<< HEAD
           "Frd#": "1.58",
+=======
+          "Frd#": "1.55",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2619",
           "RH%": "91",
           "700_RH%": "40",
@@ -835,7 +1331,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "20Z",
+<<<<<<< HEAD
           "Frd#": "1.43",
+=======
+          "Frd#": "1.40",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2620",
           "RH%": "91",
           "700_RH%": "36",
@@ -846,7 +1346,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "21Z",
+<<<<<<< HEAD
           "Frd#": "1.26",
+=======
+          "Frd#": "1.24",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2521",
           "RH%": "92",
           "700_RH%": "36",
@@ -857,7 +1361,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "22Z",
+<<<<<<< HEAD
           "Frd#": "1.59",
+=======
+          "Frd#": "1.56",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2622",
           "RH%": "89",
           "700_RH%": "39",
@@ -868,7 +1376,11 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "23Z",
+<<<<<<< HEAD
           "Frd#": "1.07",
+=======
+          "Frd#": "1.05",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2520",
           "RH%": "93",
           "700_RH%": "41",
@@ -879,7 +1391,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "00Z",
+<<<<<<< HEAD
           "Frd#": "1.71",
+=======
+          "Frd#": "1.68",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2626",
           "RH%": "83",
           "700_RH%": "42",
@@ -890,7 +1406,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "01Z",
+<<<<<<< HEAD
           "Frd#": "1.41",
+=======
+          "Frd#": "1.38",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2624",
           "RH%": "86",
           "700_RH%": "46",
@@ -901,7 +1421,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "02Z",
+<<<<<<< HEAD
           "Frd#": "0.93",
+=======
+          "Frd#": "0.91",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2520",
           "RH%": "90",
           "700_RH%": "47",
@@ -912,7 +1436,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "03Z",
+<<<<<<< HEAD
           "Frd#": "0.86",
+=======
+          "Frd#": "0.84",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2420",
           "RH%": "93",
           "700_RH%": "49",
@@ -923,7 +1451,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "04Z",
+<<<<<<< HEAD
           "Frd#": "0.84",
+=======
+          "Frd#": "0.82",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2519",
           "RH%": "96",
           "700_RH%": "47",
@@ -934,7 +1466,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "05Z",
+<<<<<<< HEAD
           "Frd#": "0.84",
+=======
+          "Frd#": "0.82",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2618",
           "RH%": "97",
           "700_RH%": "43",
@@ -945,7 +1481,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "06Z",
+<<<<<<< HEAD
           "Frd#": "0.78",
+=======
+          "Frd#": "0.77",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2617",
           "RH%": "98",
           "700_RH%": "37",
@@ -956,7 +1496,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "07Z",
+<<<<<<< HEAD
           "Frd#": "0.75",
+=======
+          "Frd#": "0.74",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2616",
           "RH%": "96",
           "700_RH%": "35",
@@ -967,7 +1511,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "08Z",
+<<<<<<< HEAD
           "Frd#": "0.76",
+=======
+          "Frd#": "0.75",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2516",
           "RH%": "96",
           "700_RH%": "38",
@@ -978,7 +1526,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "09Z",
+<<<<<<< HEAD
           "Frd#": "0.90",
+=======
+          "Frd#": "0.88",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2519",
           "RH%": "96",
           "700_RH%": "38",
@@ -989,7 +1541,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "10Z",
+<<<<<<< HEAD
           "Frd#": "1.15",
+=======
+          "Frd#": "1.13",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2623",
           "RH%": "95",
           "700_RH%": "44",
@@ -1000,7 +1556,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "11Z",
+<<<<<<< HEAD
           "Frd#": "1.09",
+=======
+          "Frd#": "1.06",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2620",
           "RH%": "88",
           "700_RH%": "35",
@@ -1011,7 +1571,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "12Z",
+<<<<<<< HEAD
           "Frd#": "1.15",
+=======
+          "Frd#": "1.13",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2621",
           "RH%": "94",
           "700_RH%": "39",
@@ -1022,7 +1586,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "13Z",
+<<<<<<< HEAD
           "Frd#": "1.18",
+=======
+          "Frd#": "1.16",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2622",
           "RH%": "97",
           "700_RH%": "52",
@@ -1033,7 +1601,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "14Z",
+<<<<<<< HEAD
           "Frd#": "1.14",
+=======
+          "Frd#": "1.12",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2722",
           "RH%": "98",
           "700_RH%": "50",
@@ -1044,7 +1616,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "15Z",
+<<<<<<< HEAD
           "Frd#": "0.95",
+=======
+          "Frd#": "0.93",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2820",
           "RH%": "97",
           "700_RH%": "48",
@@ -1055,7 +1631,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "16Z",
+<<<<<<< HEAD
           "Frd#": "0.80",
+=======
+          "Frd#": "0.79",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2920",
           "RH%": "95",
           "700_RH%": "40",
@@ -1066,7 +1646,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "17Z",
+<<<<<<< HEAD
           "Frd#": "0.85",
+=======
+          "Frd#": "0.84",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2819",
           "RH%": "97",
           "700_RH%": "37",
@@ -1077,7 +1661,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "18Z",
+<<<<<<< HEAD
           "Frd#": "0.86",
+=======
+          "Frd#": "0.85",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2817",
           "RH%": "95",
           "700_RH%": "31",
@@ -1088,7 +1676,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "19Z",
+<<<<<<< HEAD
           "Frd#": "0.75",
+=======
+          "Frd#": "0.74",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2816",
           "RH%": "95",
           "700_RH%": "19",
@@ -1099,7 +1691,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "20Z",
+<<<<<<< HEAD
           "Frd#": "0.69",
+=======
+          "Frd#": "0.68",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2716",
           "RH%": "97",
           "700_RH%": "10",
@@ -1110,7 +1706,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "21Z",
+<<<<<<< HEAD
           "Frd#": "0.71",
+=======
+          "Frd#": "0.69",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2715",
           "RH%": "96",
           "700_RH%": "6",
@@ -1121,7 +1721,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "22Z",
+<<<<<<< HEAD
           "Frd#": "0.92",
+=======
+          "Frd#": "0.91",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2717",
           "RH%": "94",
           "700_RH%": "10",
@@ -1132,7 +1736,11 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "23Z",
+<<<<<<< HEAD
           "Frd#": "0.99",
+=======
+          "Frd#": "0.97",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2618",
           "RH%": "93",
           "700_RH%": "16",
@@ -1143,7 +1751,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "00Z",
+<<<<<<< HEAD
           "Frd#": "1.04",
+=======
+          "Frd#": "1.02",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2617",
           "RH%": "93",
           "700_RH%": "14",
@@ -1154,7 +1766,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "01Z",
+<<<<<<< HEAD
           "Frd#": "0.99",
+=======
+          "Frd#": "0.97",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2616",
           "RH%": "93",
           "700_RH%": "11",
@@ -1165,7 +1781,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "02Z",
+<<<<<<< HEAD
           "Frd#": "1.01",
+=======
+          "Frd#": "0.99",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2616",
           "RH%": "93",
           "700_RH%": "10",
@@ -1176,7 +1796,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "03Z",
+<<<<<<< HEAD
           "Frd#": "0.80",
+=======
+          "Frd#": "0.79",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2714",
           "RH%": "93",
           "700_RH%": "9",
@@ -1187,7 +1811,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "04Z",
+<<<<<<< HEAD
           "Frd#": "0.67",
+=======
+          "Frd#": "0.65",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2712",
           "RH%": "91",
           "700_RH%": "8",
@@ -1198,7 +1826,11 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "05Z",
+<<<<<<< HEAD
           "Frd#": "0.41",
+=======
+          "Frd#": "0.40",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "DDFF": "2611",
           "RH%": "81",
           "700_RH%": "8",
@@ -1234,6 +1866,10 @@
           "Frd#": "0.23",
           "DDFF": "2508",
           "RH%": "73",
+<<<<<<< HEAD
+          "700_RH%": "7",
+          "850T_(C)": "-3.8",
+=======
           "700_RH%": "7",
           "850T_(C)": "-3.8",
           "QPF_(in)": "0.00"
@@ -1242,7 +1878,7 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "09Z",
-          "Frd#": "0.24",
+          "Frd#": "0.23",
           "DDFF": "2408",
           "RH%": "73",
           "700_RH%": "8",
@@ -1253,7 +1889,7 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "10Z",
-          "Frd#": "0.25",
+          "Frd#": "0.24",
           "DDFF": "2408",
           "RH%": "76",
           "700_RH%": "8",
@@ -1264,7 +1900,7 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "11Z",
-          "Frd#": "0.24",
+          "Frd#": "0.23",
           "DDFF": "2408",
           "RH%": "77",
           "700_RH%": "8",
@@ -1286,7 +1922,7 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "13Z",
-          "Frd#": "0.19",
+          "Frd#": "0.18",
           "DDFF": "2211",
           "RH%": "71",
           "700_RH%": "8",
@@ -1308,7 +1944,7 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "15Z",
-          "Frd#": "0.19",
+          "Frd#": "0.18",
           "DDFF": "2112",
           "RH%": "66",
           "700_RH%": "7",
@@ -1341,6 +1977,2321 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "18Z",
+          "Frd#": "0.06",
+          "DDFF": "1910",
+          "RH%": "71",
+          "700_RH%": "12",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        }
+      ],
+      "Southern_Greens": [
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "06Z",
+          "Frd#": "10.52",
+          "DDFF": "2837",
+          "RH%": "73",
+          "700_RH%": "4",
+          "850T_(C)": "-8.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "07Z",
+          "Frd#": "5.06",
+          "DDFF": "2839",
+          "RH%": "72",
+          "700_RH%": "4",
+          "850T_(C)": "-8.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "08Z",
+          "Frd#": "3.96",
+          "DDFF": "2836",
+          "RH%": "73",
+          "700_RH%": "4",
+          "850T_(C)": "-8.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "09Z",
+          "Frd#": "3.48",
+          "DDFF": "2835",
+          "RH%": "74",
+          "700_RH%": "4",
+          "850T_(C)": "-8.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "10Z",
+          "Frd#": "3.10",
+          "DDFF": "2832",
+          "RH%": "75",
+          "700_RH%": "13",
+          "850T_(C)": "-8.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "11Z",
+          "Frd#": "2.69",
+          "DDFF": "2831",
+          "RH%": "78",
+          "700_RH%": "26",
+          "850T_(C)": "-8.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "12Z",
+          "Frd#": "2.60",
+          "DDFF": "2830",
+          "RH%": "79",
+          "700_RH%": "37",
+          "850T_(C)": "-9.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "13Z",
+          "Frd#": "2.08",
+          "DDFF": "2827",
+          "RH%": "78",
+          "700_RH%": "51",
+          "850T_(C)": "-8.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "14Z",
+          "Frd#": "1.76",
+          "DDFF": "2826",
+          "RH%": "78",
+          "700_RH%": "60",
+          "850T_(C)": "-8.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "15Z",
+          "Frd#": "1.88",
+          "DDFF": "2726",
+          "RH%": "82",
+          "700_RH%": "59",
+          "850T_(C)": "-8.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "16Z",
+          "Frd#": "1.72",
+          "DDFF": "2724",
+          "RH%": "84",
+          "700_RH%": "42",
+          "850T_(C)": "-8.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "17Z",
+          "Frd#": "1.73",
+          "DDFF": "2622",
+          "RH%": "88",
+          "700_RH%": "35",
+          "850T_(C)": "-7.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "18Z",
+          "Frd#": "1.78",
+          "DDFF": "2621",
+          "RH%": "90",
+          "700_RH%": "36",
+          "850T_(C)": "-7.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "19Z",
+          "Frd#": "1.79",
+          "DDFF": "2621",
+          "RH%": "90",
+          "700_RH%": "32",
+          "850T_(C)": "-7.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "20Z",
+          "Frd#": "1.55",
+          "DDFF": "2523",
+          "RH%": "91",
+          "700_RH%": "32",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "21Z",
+          "Frd#": "1.43",
+          "DDFF": "2524",
+          "RH%": "90",
+          "700_RH%": "34",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "22Z",
+          "Frd#": "1.44",
+          "DDFF": "2625",
+          "RH%": "87",
+          "700_RH%": "37",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "23Z",
+          "Frd#": "1.26",
+          "DDFF": "2626",
+          "RH%": "78",
+          "700_RH%": "40",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "00Z",
+          "Frd#": "1.44",
+          "DDFF": "2627",
+          "RH%": "82",
+          "700_RH%": "43",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "01Z",
+          "Frd#": "1.38",
+          "DDFF": "2627",
+          "RH%": "87",
+          "700_RH%": "44",
+          "850T_(C)": "-6.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "02Z",
+          "Frd#": "1.32",
+          "DDFF": "2527",
+          "RH%": "86",
+          "700_RH%": "44",
+          "850T_(C)": "-5.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "03Z",
+          "Frd#": "1.28",
+          "DDFF": "2527",
+          "RH%": "86",
+          "700_RH%": "47",
+          "850T_(C)": "-5.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "04Z",
+          "Frd#": "1.30",
+          "DDFF": "2526",
+          "RH%": "89",
+          "700_RH%": "43",
+          "850T_(C)": "-5.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "05Z",
+          "Frd#": "1.20",
+          "DDFF": "2624",
+          "RH%": "91",
+          "700_RH%": "34",
+          "850T_(C)": "-5.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "06Z",
+          "Frd#": "1.05",
+          "DDFF": "2622",
+          "RH%": "92",
+          "700_RH%": "34",
+          "850T_(C)": "-5.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "07Z",
+          "Frd#": "1.02",
+          "DDFF": "2522",
+          "RH%": "93",
+          "700_RH%": "36",
+          "850T_(C)": "-5.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "08Z",
+          "Frd#": "0.99",
+          "DDFF": "2522",
+          "RH%": "94",
+          "700_RH%": "38",
+          "850T_(C)": "-5.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "09Z",
+          "Frd#": "0.95",
+          "DDFF": "2522",
+          "RH%": "95",
+          "700_RH%": "40",
+          "850T_(C)": "-5.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "10Z",
+          "Frd#": "0.94",
+          "DDFF": "2523",
+          "RH%": "97",
+          "700_RH%": "40",
+          "850T_(C)": "-5.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "11Z",
+          "Frd#": "0.91",
+          "DDFF": "2622",
+          "RH%": "96",
+          "700_RH%": "43",
+          "850T_(C)": "-5.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "12Z",
+          "Frd#": "0.99",
+          "DDFF": "2623",
+          "RH%": "94",
+          "700_RH%": "41",
+          "850T_(C)": "-5.5",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "13Z",
+          "Frd#": "1.09",
+          "DDFF": "2623",
+          "RH%": "95",
+          "700_RH%": "37",
+          "850T_(C)": "-5.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "14Z",
+          "Frd#": "1.11",
+          "DDFF": "2723",
+          "RH%": "95",
+          "700_RH%": "48",
+          "850T_(C)": "-5.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "15Z",
+          "Frd#": "1.12",
+          "DDFF": "2721",
+          "RH%": "95",
+          "700_RH%": "54",
+          "850T_(C)": "-6.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "16Z",
+          "Frd#": "1.23",
+          "DDFF": "2720",
+          "RH%": "95",
+          "700_RH%": "39",
+          "850T_(C)": "-6.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "17Z",
+          "Frd#": "1.17",
+          "DDFF": "2819",
+          "RH%": "94",
+          "700_RH%": "32",
+          "850T_(C)": "-6.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "18Z",
+          "Frd#": "1.10",
+          "DDFF": "2817",
+          "RH%": "93",
+          "700_RH%": "29",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "19Z",
+          "Frd#": "1.14",
+          "DDFF": "2716",
+          "RH%": "92",
+          "700_RH%": "19",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "20Z",
+          "Frd#": "1.21",
+          "DDFF": "2718",
+          "RH%": "92",
+          "700_RH%": "11",
+          "850T_(C)": "-6.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "21Z",
+          "Frd#": "1.39",
+          "DDFF": "2719",
+          "RH%": "91",
+          "700_RH%": "7",
+          "850T_(C)": "-6.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "22Z",
+          "Frd#": "1.45",
+          "DDFF": "2720",
+          "RH%": "88",
+          "700_RH%": "8",
+          "850T_(C)": "-6.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "23Z",
+          "Frd#": "1.45",
+          "DDFF": "2720",
+          "RH%": "89",
+          "700_RH%": "14",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "00Z",
+          "Frd#": "1.37",
+          "DDFF": "2620",
+          "RH%": "89",
+          "700_RH%": "15",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "01Z",
+          "Frd#": "1.28",
+          "DDFF": "2619",
+          "RH%": "88",
+          "700_RH%": "12",
+          "850T_(C)": "-5.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "02Z",
+          "Frd#": "1.07",
+          "DDFF": "2618",
+          "RH%": "90",
+          "700_RH%": "10",
+          "850T_(C)": "-5.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "03Z",
+          "Frd#": "0.82",
+          "DDFF": "2617",
+          "RH%": "87",
+          "700_RH%": "9",
+          "850T_(C)": "-5.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "04Z",
+          "Frd#": "0.60",
+          "DDFF": "2616",
+          "RH%": "81",
+          "700_RH%": "9",
+          "850T_(C)": "-4.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "05Z",
+          "Frd#": "0.45",
+          "DDFF": "2614",
+          "RH%": "75",
+          "700_RH%": "9",
+          "850T_(C)": "-3.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "06Z",
+          "Frd#": "0.35",
+          "DDFF": "2613",
+          "RH%": "69",
+          "700_RH%": "8",
+          "850T_(C)": "-2.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "07Z",
+          "Frd#": "0.30",
+          "DDFF": "2611",
+          "RH%": "66",
+          "700_RH%": "8",
+          "850T_(C)": "-2.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "08Z",
+          "Frd#": "0.32",
+          "DDFF": "2512",
+          "RH%": "70",
+          "700_RH%": "8",
+          "850T_(C)": "-2.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "09Z",
+          "Frd#": "0.33",
+          "DDFF": "2512",
+          "RH%": "72",
+          "700_RH%": "8",
+          "850T_(C)": "-3.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "10Z",
+          "Frd#": "0.32",
+          "DDFF": "2511",
+          "RH%": "74",
+          "700_RH%": "8",
+          "850T_(C)": "-3.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "11Z",
+          "Frd#": "0.31",
+          "DDFF": "2411",
+          "RH%": "76",
+          "700_RH%": "8",
+          "850T_(C)": "-3.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "12Z",
+          "Frd#": "0.30",
+          "DDFF": "2312",
+          "RH%": "75",
+          "700_RH%": "7",
+          "850T_(C)": "-3.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "13Z",
+          "Frd#": "0.27",
+          "DDFF": "2312",
+          "RH%": "72",
+          "700_RH%": "7",
+          "850T_(C)": "-3.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "14Z",
+          "Frd#": "0.24",
+          "DDFF": "2212",
+          "RH%": "70",
+          "700_RH%": "7",
+          "850T_(C)": "-3.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "15Z",
+          "Frd#": "0.18",
+          "DDFF": "2111",
+          "RH%": "69",
+          "700_RH%": "7",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "16Z",
+          "Frd#": "0.14",
+          "DDFF": "2011",
+          "RH%": "70",
+          "700_RH%": "8",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "17Z",
+          "Frd#": "0.11",
+          "DDFF": "2011",
+          "RH%": "73",
+          "700_RH%": "13",
+          "850T_(C)": "-3.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "18Z",
+          "Frd#": "0.06",
+          "DDFF": "1909",
+          "RH%": "73",
+          "700_RH%": "15",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        }
+      ],
+      "Combined_Greens": [
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "06Z",
+          "Frd#": "6.94",
+          "DDFF": "2736",
+          "RH%": "75",
+          "700_RH%": "15",
+          "850T_(C)": "-9.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "07Z",
+          "Frd#": "4.75",
+          "DDFF": "2739",
+          "RH%": "74",
+          "700_RH%": "15",
+          "850T_(C)": "-9.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "08Z",
+          "Frd#": "3.73",
+          "DDFF": "2738",
+          "RH%": "74",
+          "700_RH%": "13",
+          "850T_(C)": "-9.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "09Z",
+          "Frd#": "3.56",
+          "DDFF": "2838",
+          "RH%": "75",
+          "700_RH%": "11",
+          "850T_(C)": "-9.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "10Z",
+          "Frd#": "2.99",
+          "DDFF": "2836",
+          "RH%": "75",
+          "700_RH%": "12",
+          "850T_(C)": "-9.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "11Z",
+          "Frd#": "2.61",
+          "DDFF": "2835",
+          "RH%": "77",
+          "700_RH%": "21",
+          "850T_(C)": "-9.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "12Z",
+          "Frd#": "2.31",
+          "DDFF": "2834",
+          "RH%": "75",
+          "700_RH%": "32",
+          "850T_(C)": "-9.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "13Z",
+          "Frd#": "1.85",
+          "DDFF": "2832",
+          "RH%": "73",
+          "700_RH%": "49",
+          "850T_(C)": "-9.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "14Z",
+          "Frd#": "1.62",
+          "DDFF": "2729",
+          "RH%": "73",
+          "700_RH%": "60",
+          "850T_(C)": "-9.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "15Z",
+          "Frd#": "1.68",
+          "DDFF": "2728",
+          "RH%": "77",
+          "700_RH%": "66",
+          "850T_(C)": "-9.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "16Z",
+          "Frd#": "1.79",
+          "DDFF": "2727",
+          "RH%": "83",
+          "700_RH%": "54",
+          "850T_(C)": "-9.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "17Z",
+          "Frd#": "1.80",
+          "DDFF": "2626",
+          "RH%": "85",
+          "700_RH%": "43",
+          "850T_(C)": "-8.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "18Z",
+          "Frd#": "1.87",
+          "DDFF": "2626",
+          "RH%": "88",
+          "700_RH%": "41",
+          "850T_(C)": "-8.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "19Z",
+          "Frd#": "1.83",
+          "DDFF": "2625",
+          "RH%": "90",
+          "700_RH%": "39",
+          "850T_(C)": "-7.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "20Z",
+          "Frd#": "1.46",
+          "DDFF": "2624",
+          "RH%": "91",
+          "700_RH%": "38",
+          "850T_(C)": "-7.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "21Z",
+          "Frd#": "1.32",
+          "DDFF": "2624",
+          "RH%": "92",
+          "700_RH%": "37",
+          "850T_(C)": "-7.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "22Z",
+          "Frd#": "1.44",
+          "DDFF": "2624",
+          "RH%": "89",
+          "700_RH%": "37",
+          "850T_(C)": "-6.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "23Z",
+          "Frd#": "1.25",
+          "DDFF": "2624",
+          "RH%": "87",
+          "700_RH%": "41",
+          "850T_(C)": "-6.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "00Z",
+          "Frd#": "1.40",
+          "DDFF": "2524",
+          "RH%": "86",
+          "700_RH%": "43",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "01Z",
+          "Frd#": "1.31",
+          "DDFF": "2525",
+          "RH%": "87",
+          "700_RH%": "44",
+          "850T_(C)": "-6.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "02Z",
+          "Frd#": "1.22",
+          "DDFF": "2626",
+          "RH%": "88",
+          "700_RH%": "45",
+          "850T_(C)": "-6.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "03Z",
+          "Frd#": "1.06",
+          "DDFF": "2622",
+          "RH%": "91",
+          "700_RH%": "48",
+          "850T_(C)": "-5.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "04Z",
+          "Frd#": "1.01",
+          "DDFF": "2619",
+          "RH%": "94",
+          "700_RH%": "46",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "05Z",
+          "Frd#": "1.01",
+          "DDFF": "2619",
+          "RH%": "93",
+          "700_RH%": "40",
+          "850T_(C)": "-6.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "06Z",
+          "Frd#": "0.96",
+          "DDFF": "2617",
+          "RH%": "93",
+          "700_RH%": "38",
+          "850T_(C)": "-6.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "07Z",
+          "Frd#": "0.86",
+          "DDFF": "2615",
+          "RH%": "92",
+          "700_RH%": "37",
+          "850T_(C)": "-6.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "08Z",
+          "Frd#": "0.85",
+          "DDFF": "2516",
+          "RH%": "94",
+          "700_RH%": "37",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "09Z",
+          "Frd#": "0.89",
+          "DDFF": "2518",
+          "RH%": "96",
+          "700_RH%": "37",
+          "850T_(C)": "-5.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "10Z",
+          "Frd#": "0.99",
+          "DDFF": "2520",
+          "RH%": "96",
+          "700_RH%": "41",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "11Z",
+          "Frd#": "0.98",
+          "DDFF": "2621",
+          "RH%": "93",
+          "700_RH%": "40",
+          "850T_(C)": "-5.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "12Z",
+          "Frd#": "1.04",
+          "DDFF": "2622",
+          "RH%": "95",
+          "700_RH%": "44",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "13Z",
+          "Frd#": "1.07",
+          "DDFF": "2722",
+          "RH%": "97",
+          "700_RH%": "47",
+          "850T_(C)": "-6.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "14Z",
+          "Frd#": "1.01",
+          "DDFF": "2820",
+          "RH%": "97",
+          "700_RH%": "53",
+          "850T_(C)": "-6.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "15Z",
+          "Frd#": "0.95",
+          "DDFF": "2921",
+          "RH%": "95",
+          "700_RH%": "48",
+          "850T_(C)": "-6.6",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "16Z",
+          "Frd#": "0.95",
+          "DDFF": "2923",
+          "RH%": "93",
+          "700_RH%": "39",
+          "850T_(C)": "-7.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "17Z",
+          "Frd#": "0.93",
+          "DDFF": "2921",
+          "RH%": "93",
+          "700_RH%": "34",
+          "850T_(C)": "-7.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "18Z",
+          "Frd#": "0.91",
+          "DDFF": "2819",
+          "RH%": "91",
+          "700_RH%": "29",
+          "850T_(C)": "-7.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "19Z",
+          "Frd#": "0.89",
+          "DDFF": "2818",
+          "RH%": "90",
+          "700_RH%": "19",
+          "850T_(C)": "-7.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "20Z",
+          "Frd#": "0.91",
+          "DDFF": "2818",
+          "RH%": "90",
+          "700_RH%": "10",
+          "850T_(C)": "-7.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "21Z",
+          "Frd#": "1.00",
+          "DDFF": "2718",
+          "RH%": "90",
+          "700_RH%": "7",
+          "850T_(C)": "-6.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "22Z",
+          "Frd#": "1.10",
+          "DDFF": "2719",
+          "RH%": "90",
+          "700_RH%": "10",
+          "850T_(C)": "-6.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "23Z",
+          "Frd#": "1.18",
+          "DDFF": "2620",
+          "RH%": "91",
+          "700_RH%": "15",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "00Z",
+          "Frd#": "1.15",
+          "DDFF": "2620",
+          "RH%": "91",
+          "700_RH%": "14",
+          "850T_(C)": "-6.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "01Z",
+          "Frd#": "1.11",
+          "DDFF": "2620",
+          "RH%": "91",
+          "700_RH%": "11",
+          "850T_(C)": "-6.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "02Z",
+          "Frd#": "1.04",
+          "DDFF": "2619",
+          "RH%": "92",
+          "700_RH%": "9",
+          "850T_(C)": "-6.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "03Z",
+          "Frd#": "0.87",
+          "DDFF": "2717",
+          "RH%": "91",
+          "700_RH%": "9",
+          "850T_(C)": "-6.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "04Z",
+          "Frd#": "0.67",
+          "DDFF": "2615",
+          "RH%": "88",
+          "700_RH%": "8",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "05Z",
+          "Frd#": "0.48",
+          "DDFF": "2614",
+          "RH%": "82",
+          "700_RH%": "8",
+          "850T_(C)": "-5.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "06Z",
+          "Frd#": "0.36",
+          "DDFF": "2512",
+          "RH%": "76",
+          "700_RH%": "8",
+          "850T_(C)": "-4.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "07Z",
+          "Frd#": "0.29",
+          "DDFF": "2511",
+          "RH%": "70",
+          "700_RH%": "8",
+          "850T_(C)": "-3.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "08Z",
+          "Frd#": "0.29",
+          "DDFF": "2512",
+          "RH%": "71",
+          "700_RH%": "7",
+          "850T_(C)": "-3.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "09Z",
+          "Frd#": "0.31",
+          "DDFF": "2512",
+          "RH%": "74",
+          "700_RH%": "8",
+          "850T_(C)": "-4.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "10Z",
+          "Frd#": "0.30",
+          "DDFF": "2511",
+          "RH%": "77",
+          "700_RH%": "8",
+          "850T_(C)": "-4.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "11Z",
+          "Frd#": "0.27",
+          "DDFF": "2410",
+          "RH%": "77",
+          "700_RH%": "8",
+          "850T_(C)": "-4.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "12Z",
+          "Frd#": "0.23",
+          "DDFF": "2209",
+          "RH%": "75",
+          "700_RH%": "7",
+          "850T_(C)": "-3.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "13Z",
+          "Frd#": "0.21",
+          "DDFF": "2210",
+          "RH%": "72",
+          "700_RH%": "7",
+          "850T_(C)": "-3.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "14Z",
+          "Frd#": "0.20",
+          "DDFF": "2111",
+          "RH%": "70",
+          "700_RH%": "7",
+          "850T_(C)": "-3.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "15Z",
+          "Frd#": "0.16",
+          "DDFF": "2011",
+          "RH%": "68",
+          "700_RH%": "7",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "16Z",
+          "Frd#": "0.14",
+          "DDFF": "2011",
+          "RH%": "69",
+          "700_RH%": "7",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "17Z",
+          "Frd#": "0.11",
+          "DDFF": "2010",
+          "RH%": "71",
+          "700_RH%": "8",
+          "850T_(C)": "-2.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "18Z",
+          "Frd#": "0.06",
+          "DDFF": "1910",
+          "RH%": "72",
+          "700_RH%": "11",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        }
+      ]
+    },
+    "gfs": {
+      "Northern_Greens": [
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "06Z",
+          "Frd#": "3.13",
+          "DDFF": "2936",
+          "RH%": "88",
+          "700_RH%": "31",
+          "850T_(C)": "-10.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "09Z",
+          "Frd#": "2.35",
+          "DDFF": "2932",
+          "RH%": "84",
+          "700_RH%": "21",
+          "850T_(C)": "-11.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "12Z",
+          "Frd#": "1.33",
+          "DDFF": "2929",
+          "RH%": "76",
+          "700_RH%": "19",
+          "850T_(C)": "-10.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "15Z",
+          "Frd#": "1.83",
+          "DDFF": "2828",
+          "RH%": "77",
+          "700_RH%": "88",
+          "850T_(C)": "-10.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "18Z",
+          "Frd#": "1.99",
+          "DDFF": "2826",
+          "RH%": "86",
+          "700_RH%": "57",
+          "850T_(C)": "-9.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "21Z",
+          "Frd#": "1.13",
+          "DDFF": "2824",
+          "RH%": "95",
+          "700_RH%": "50",
+          "850T_(C)": "-7.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "00Z",
+          "Frd#": "0.89",
+          "DDFF": "2719",
+          "RH%": "96",
+          "700_RH%": "48",
+          "850T_(C)": "-7.0",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "03Z",
+          "Frd#": "0.67",
+          "DDFF": "2616",
+          "RH%": "97",
+          "700_RH%": "48",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.02"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "06Z",
+          "Frd#": "0.65",
+          "DDFF": "2615",
+          "RH%": "96",
+          "700_RH%": "49",
+          "850T_(C)": "-6.3",
+          "QPF_(in)": "0.05"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "09Z",
+          "Frd#": "0.69",
+          "DDFF": "2716",
+          "RH%": "96",
+          "700_RH%": "54",
+          "850T_(C)": "-6.3",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "12Z",
+          "Frd#": "0.81",
+          "DDFF": "2719",
+          "RH%": "98",
+          "700_RH%": "55",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.04"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "15Z",
+          "Frd#": "0.84",
+          "DDFF": "2819",
+          "RH%": "98",
+          "700_RH%": "67",
+          "850T_(C)": "-6.8",
+          "QPF_(in)": "0.04"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "18Z",
+          "Frd#": "0.87",
+          "DDFF": "2818",
+          "RH%": "97",
+          "700_RH%": "22",
+          "850T_(C)": "-7.2",
+          "QPF_(in)": "0.07"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "21Z",
+          "Frd#": "0.85",
+          "DDFF": "2716",
+          "RH%": "90",
+          "700_RH%": "8",
+          "850T_(C)": "-6.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "00Z",
+          "Frd#": "1.28",
+          "DDFF": "2717",
+          "RH%": "86",
+          "700_RH%": "8",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "03Z",
+          "Frd#": "0.49",
+          "DDFF": "2713",
+          "RH%": "80",
+          "700_RH%": "8",
+          "850T_(C)": "-4.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "06Z",
+          "Frd#": "0.25",
+          "DDFF": "2508",
+          "RH%": "67",
+          "700_RH%": "17",
+          "850T_(C)": "-3.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "09Z",
+          "Frd#": "0.21",
+          "DDFF": "2308",
+          "RH%": "56",
+          "700_RH%": "23",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "12Z",
+          "Frd#": "0.05",
+          "DDFF": "2005",
+          "RH%": "49",
+          "700_RH%": "23",
+          "850T_(C)": "-2.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "15Z",
+          "Frd#": "0.03",
+          "DDFF": "1708",
+          "RH%": "44",
+          "700_RH%": "24",
+          "850T_(C)": "-2.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "18Z",
+          "Frd#": "0.02",
+          "DDFF": "1807",
+          "RH%": "46",
+          "700_RH%": "29",
+          "850T_(C)": "-1.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "21Z",
+          "Frd#": "0.06",
+          "DDFF": "1707",
+          "RH%": "48",
+          "700_RH%": "48",
+          "850T_(C)": "-1.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "00Z",
+          "Frd#": "0.07",
+          "DDFF": "1708",
+          "RH%": "53",
+          "700_RH%": "74",
+          "850T_(C)": "-1.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "03Z",
+          "Frd#": "0.04",
+          "DDFF": "1706",
+          "RH%": "60",
+          "700_RH%": "89",
+          "850T_(C)": "-2.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "06Z",
+          "Frd#": "0.02",
+          "DDFF": "1704",
+          "RH%": "63",
+          "700_RH%": "91",
+          "850T_(C)": "-3.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "09Z",
+          "Frd#": "0.01",
+          "DDFF": "3501",
+          "RH%": "68",
+          "700_RH%": "94",
+          "850T_(C)": "-3.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "12Z",
+          "Frd#": "0.04",
+          "DDFF": "3506",
+          "RH%": "67",
+          "700_RH%": "95",
+          "850T_(C)": "-3.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "15Z",
+          "Frd#": "0.06",
+          "DDFF": "3406",
+          "RH%": "73",
+          "700_RH%": "87",
+          "850T_(C)": "-4.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "18Z",
+          "Frd#": "0.22",
+          "DDFF": "3210",
+          "RH%": "85",
+          "700_RH%": "38",
+          "850T_(C)": "-5.5",
+          "QPF_(in)": "0.00"
+        }
+      ],
+      "Central_Greens": [
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "06Z",
+          "Frd#": "3.68",
+          "DDFF": "2935",
+          "RH%": "81",
+          "700_RH%": "20",
+          "850T_(C)": "-9.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "09Z",
+          "Frd#": "2.91",
+          "DDFF": "3030",
+          "RH%": "86",
+          "700_RH%": "8",
+          "850T_(C)": "-10.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "12Z",
+          "Frd#": "1.45",
+          "DDFF": "3026",
+          "RH%": "77",
+          "700_RH%": "35",
+          "850T_(C)": "-9.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "15Z",
+          "Frd#": "1.50",
+          "DDFF": "2819",
+          "RH%": "78",
+          "700_RH%": "69",
+          "850T_(C)": "-9.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "18Z",
+          "Frd#": "1.73",
+          "DDFF": "2821",
+          "RH%": "81",
+          "700_RH%": "58",
+          "850T_(C)": "-7.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "21Z",
+          "Frd#": "1.90",
+          "DDFF": "2722",
+          "RH%": "82",
+          "700_RH%": "44",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "00Z",
+          "Frd#": "1.12",
+          "DDFF": "2620",
+          "RH%": "85",
+          "700_RH%": "40",
+          "850T_(C)": "-6.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "03Z",
+          "Frd#": "0.89",
+          "DDFF": "2520",
+          "RH%": "85",
+          "700_RH%": "40",
+          "850T_(C)": "-5.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "06Z",
+          "Frd#": "0.92",
+          "DDFF": "2621",
+          "RH%": "86",
+          "700_RH%": "36",
+          "850T_(C)": "-5.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "09Z",
+          "Frd#": "0.82",
+          "DDFF": "2520",
+          "RH%": "89",
+          "700_RH%": "43",
+          "850T_(C)": "-5.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "12Z",
+          "Frd#": "0.69",
+          "DDFF": "2717",
+          "RH%": "97",
+          "700_RH%": "46",
+          "850T_(C)": "-5.8",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "15Z",
+          "Frd#": "0.73",
+          "DDFF": "2815",
+          "RH%": "98",
+          "700_RH%": "58",
+          "850T_(C)": "-6.6",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "18Z",
+          "Frd#": "0.95",
+          "DDFF": "2913",
+          "RH%": "87",
+          "700_RH%": "16",
+          "850T_(C)": "-6.6",
+          "QPF_(in)": "0.02"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "21Z",
+          "Frd#": "0.69",
+          "DDFF": "2711",
+          "RH%": "79",
+          "700_RH%": "10",
+          "850T_(C)": "-5.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "00Z",
+          "Frd#": "0.46",
+          "DDFF": "2809",
+          "RH%": "74",
+          "700_RH%": "8",
+          "850T_(C)": "-4.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "03Z",
+          "Frd#": "0.17",
+          "DDFF": "2705",
+          "RH%": "64",
+          "700_RH%": "7",
+          "850T_(C)": "-3.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "06Z",
+          "Frd#": "0.12",
+          "DDFF": "2206",
+          "RH%": "63",
+          "700_RH%": "8",
+          "850T_(C)": "-2.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "09Z",
+          "Frd#": "0.10",
+          "DDFF": "2205",
+          "RH%": "50",
+          "700_RH%": "9",
+          "850T_(C)": "-1.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "12Z",
+          "Frd#": "0.04",
+          "DDFF": "1907",
+          "RH%": "50",
+          "700_RH%": "15",
+          "850T_(C)": "-1.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "15Z",
+          "Frd#": "0.01",
+          "DDFF": "1809",
+          "RH%": "49",
+          "700_RH%": "26",
+          "850T_(C)": "-2.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "18Z",
+          "Frd#": "0.01",
+          "DDFF": "1806",
+          "RH%": "53",
+          "700_RH%": "33",
+          "850T_(C)": "-1.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "21Z",
+          "Frd#": "0.08",
+          "DDFF": "1607",
+          "RH%": "57",
+          "700_RH%": "84",
+          "850T_(C)": "-1.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "00Z",
+          "Frd#": "0.11",
+          "DDFF": "1608",
+          "RH%": "67",
+          "700_RH%": "85",
+          "850T_(C)": "-2.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "03Z",
+          "Frd#": "0.13",
+          "DDFF": "1507",
+          "RH%": "73",
+          "700_RH%": "79",
+          "850T_(C)": "-3.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "06Z",
+          "Frd#": "0.09",
+          "DDFF": "1504",
+          "RH%": "75",
+          "700_RH%": "76",
+          "850T_(C)": "-3.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "09Z",
+          "Frd#": "0.04",
+          "DDFF": "0701",
+          "RH%": "82",
+          "700_RH%": "94",
+          "850T_(C)": "-4.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "12Z",
+          "Frd#": "0.01",
+          "DDFF": "3606",
+          "RH%": "77",
+          "700_RH%": "95",
+          "850T_(C)": "-3.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "15Z",
+          "Frd#": "0.09",
+          "DDFF": "3408",
+          "RH%": "77",
+          "700_RH%": "96",
+          "850T_(C)": "-4.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "18Z",
+          "Frd#": "0.38",
+          "DDFF": "3214",
+          "RH%": "82",
+          "700_RH%": "88",
+          "850T_(C)": "-5.2",
+          "QPF_(in)": "0.00"
+        }
+      ],
+      "Southern_Greens": [
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "06Z",
+          "Frd#": "2.91",
+          "DDFF": "2934",
+          "RH%": "80",
+          "700_RH%": "8",
+          "850T_(C)": "-9.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "09Z",
+          "Frd#": "2.55",
+          "DDFF": "3031",
+          "RH%": "82",
+          "700_RH%": "4",
+          "850T_(C)": "-9.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "12Z",
+          "Frd#": "1.53",
+          "DDFF": "2926",
+          "RH%": "81",
+          "700_RH%": "39",
+          "850T_(C)": "-9.1",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "15Z",
+          "Frd#": "1.68",
+          "DDFF": "2824",
+          "RH%": "80",
+          "700_RH%": "63",
+          "850T_(C)": "-8.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "18Z",
+          "Frd#": "1.96",
+          "DDFF": "2822",
+          "RH%": "82",
+          "700_RH%": "40",
+          "850T_(C)": "-7.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "21Z",
+          "Frd#": "1.62",
+          "DDFF": "2724",
+          "RH%": "85",
+          "700_RH%": "40",
+          "850T_(C)": "-6.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "00Z",
+          "Frd#": "1.07",
+          "DDFF": "2725",
+          "RH%": "77",
+          "700_RH%": "38",
+          "850T_(C)": "-5.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "03Z",
+          "Frd#": "1.17",
+          "DDFF": "2624",
+          "RH%": "81",
+          "700_RH%": "38",
+          "850T_(C)": "-5.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "06Z",
+          "Frd#": "1.06",
+          "DDFF": "2623",
+          "RH%": "84",
+          "700_RH%": "41",
+          "850T_(C)": "-5.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "09Z",
+          "Frd#": "1.06",
+          "DDFF": "2623",
+          "RH%": "86",
+          "700_RH%": "40",
+          "850T_(C)": "-5.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "12Z",
+          "Frd#": "0.83",
+          "DDFF": "2722",
+          "RH%": "93",
+          "700_RH%": "47",
+          "850T_(C)": "-5.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "15Z",
+          "Frd#": "0.78",
+          "DDFF": "2817",
+          "RH%": "96",
+          "700_RH%": "51",
+          "850T_(C)": "-6.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "18Z",
+          "Frd#": "1.42",
+          "DDFF": "2815",
+          "RH%": "84",
+          "700_RH%": "14",
+          "850T_(C)": "-6.4",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Wed",
+          "Date": "12/09",
+          "Time": "21Z",
+          "Frd#": "1.14",
+          "DDFF": "2715",
+          "RH%": "78",
+          "700_RH%": "10",
+          "850T_(C)": "-5.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "00Z",
+          "Frd#": "0.54",
+          "DDFF": "2814",
+          "RH%": "74",
+          "700_RH%": "9",
+          "850T_(C)": "-4.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "03Z",
+          "Frd#": "0.23",
+          "DDFF": "2707",
+          "RH%": "61",
+          "700_RH%": "7",
+          "850T_(C)": "-1.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "06Z",
+          "Frd#": "0.15",
+          "DDFF": "2406",
+          "RH%": "59",
+          "700_RH%": "7",
+          "850T_(C)": "-2.1",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "09Z",
+<<<<<<< HEAD
+          "Frd#": "0.24",
+          "DDFF": "2408",
+          "RH%": "73",
+          "700_RH%": "8",
+          "850T_(C)": "-4.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "10Z",
+          "Frd#": "0.25",
+          "DDFF": "2408",
+          "RH%": "76",
+          "700_RH%": "8",
+          "850T_(C)": "-4.6",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "11Z",
+          "Frd#": "0.24",
+          "DDFF": "2408",
+          "RH%": "77",
+          "700_RH%": "8",
+          "850T_(C)": "-4.4",
+=======
+          "Frd#": "0.09",
+          "DDFF": "2304",
+          "RH%": "47",
+          "700_RH%": "8",
+          "850T_(C)": "-1.4",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "12Z",
+<<<<<<< HEAD
+          "Frd#": "0.20",
+          "DDFF": "2210",
+          "RH%": "75",
+          "700_RH%": "8",
+          "850T_(C)": "-3.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "13Z",
+          "Frd#": "0.19",
+          "DDFF": "2211",
+          "RH%": "71",
+          "700_RH%": "8",
+          "850T_(C)": "-3.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "14Z",
+          "Frd#": "0.19",
+          "DDFF": "2211",
+          "RH%": "66",
+          "700_RH%": "8",
+          "850T_(C)": "-2.7",
+=======
+          "Frd#": "0.04",
+          "DDFF": "2005",
+          "RH%": "44",
+          "700_RH%": "19",
+          "850T_(C)": "-1.3",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "15Z",
+<<<<<<< HEAD
+          "Frd#": "0.19",
+          "DDFF": "2112",
+          "RH%": "66",
+          "700_RH%": "7",
+          "850T_(C)": "-2.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "16Z",
+          "Frd#": "0.15",
+          "DDFF": "2112",
+          "RH%": "66",
+          "700_RH%": "6",
+          "850T_(C)": "-2.4",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "17Z",
+          "Frd#": "0.12",
+          "DDFF": "2011",
+          "RH%": "70",
+          "700_RH%": "6",
+          "850T_(C)": "-2.7",
+=======
+          "Frd#": "0.01",
+          "DDFF": "1808",
+          "RH%": "48",
+          "700_RH%": "27",
+          "850T_(C)": "-2.1",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "18Z",
+<<<<<<< HEAD
           "Frd#": "0.06",
           "DDFF": "1910",
           "RH%": "71",
@@ -1930,10 +4881,50 @@
           "DDFF": "2511",
           "RH%": "72",
           "700_RH%": "8",
+=======
+          "Frd#": "0.02",
+          "DDFF": "1704",
+          "RH%": "56",
+          "700_RH%": "49",
+          "850T_(C)": "-2.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "21Z",
+          "Frd#": "0.12",
+          "DDFF": "1507",
+          "RH%": "61",
+          "700_RH%": "79",
+          "850T_(C)": "-2.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "00Z",
+          "Frd#": "0.17",
+          "DDFF": "1409",
+          "RH%": "71",
+          "700_RH%": "75",
+          "850T_(C)": "-2.7",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "03Z",
+          "Frd#": "0.17",
+          "DDFF": "1307",
+          "RH%": "76",
+          "700_RH%": "76",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "850T_(C)": "-3.2",
           "QPF_(in)": "0.00"
         },
         {
+<<<<<<< HEAD
           "Day": "Thu",
           "Date": "12/10",
           "Time": "11Z",
@@ -2019,11 +5010,66 @@
           "RH%": "74",
           "700_RH%": "15",
           "850T_(C)": "-2.9",
+=======
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "06Z",
+          "Frd#": "0.11",
+          "DDFF": "1404",
+          "RH%": "81",
+          "700_RH%": "93",
+          "850T_(C)": "-4.0",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "09Z",
+          "Frd#": "0.07",
+          "DDFF": "0502",
+          "RH%": "88",
+          "700_RH%": "96",
+          "850T_(C)": "-4.1",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "12Z",
+          "Frd#": "0.01",
+          "DDFF": "3605",
+          "RH%": "82",
+          "700_RH%": "94",
+          "850T_(C)": "-3.9",
+          "QPF_(in)": "0.01"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "15Z",
+          "Frd#": "0.11",
+          "DDFF": "3307",
+          "RH%": "82",
+          "700_RH%": "97",
+          "850T_(C)": "-4.2",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "18Z",
+          "Frd#": "0.51",
+          "DDFF": "3115",
+          "RH%": "88",
+          "700_RH%": "90",
+          "850T_(C)": "-5.1",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         }
       ],
       "Combined_Greens": [
         {
+<<<<<<< HEAD
           "Day": "Tue",
           "Date": "12/08",
           "Time": "06Z",
@@ -2032,16 +5078,56 @@
           "RH%": "74",
           "700_RH%": "15",
           "850T_(C)": "-9.4",
+=======
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "06Z",
+          "Frd#": "3.24",
+          "DDFF": "2936",
+          "RH%": "83",
+          "700_RH%": "19",
+          "850T_(C)": "-9.8",
           "QPF_(in)": "0.00"
         },
         {
           "Day": "Tue",
           "Date": "12/08",
+          "Time": "09Z",
+          "Frd#": "2.60",
+          "DDFF": "2932",
+          "RH%": "84",
+          "700_RH%": "11",
+          "850T_(C)": "-10.3",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+<<<<<<< HEAD
           "Time": "07Z",
           "Frd#": "4.92",
           "DDFF": "2739",
           "RH%": "74",
           "700_RH%": "15",
+=======
+          "Time": "12Z",
+          "Frd#": "1.44",
+          "DDFF": "2929",
+          "RH%": "78",
+          "700_RH%": "31",
+          "850T_(C)": "-9.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Tue",
+          "Date": "12/08",
+          "Time": "15Z",
+          "Frd#": "1.67",
+          "DDFF": "2828",
+          "RH%": "78",
+          "700_RH%": "73",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "850T_(C)": "-9.5",
           "QPF_(in)": "0.00"
         },
@@ -2159,11 +5245,19 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "18Z",
+<<<<<<< HEAD
           "Frd#": "1.88",
           "DDFF": "2626",
           "RH%": "88",
           "700_RH%": "41",
           "850T_(C)": "-8.2",
+=======
+          "Frd#": "1.89",
+          "DDFF": "2826",
+          "RH%": "83",
+          "700_RH%": "51",
+          "850T_(C)": "-8.1",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         },
         {
@@ -2192,6 +5286,7 @@
           "Day": "Tue",
           "Date": "12/08",
           "Time": "21Z",
+<<<<<<< HEAD
           "Frd#": "1.32",
           "DDFF": "2624",
           "RH%": "92",
@@ -2219,12 +5314,20 @@
           "RH%": "86",
           "700_RH%": "40",
           "850T_(C)": "-6.5",
+=======
+          "Frd#": "1.55",
+          "DDFF": "2824",
+          "RH%": "87",
+          "700_RH%": "44",
+          "850T_(C)": "-7.0",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         },
         {
           "Day": "Wed",
           "Date": "12/09",
           "Time": "00Z",
+<<<<<<< HEAD
           "Frd#": "1.41",
           "DDFF": "2524",
           "RH%": "86",
@@ -2252,12 +5355,20 @@
           "RH%": "89",
           "700_RH%": "44",
           "850T_(C)": "-6.1",
+=======
+          "Frd#": "1.03",
+          "DDFF": "2719",
+          "RH%": "86",
+          "700_RH%": "42",
+          "850T_(C)": "-6.4",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         },
         {
           "Day": "Wed",
           "Date": "12/09",
           "Time": "03Z",
+<<<<<<< HEAD
           "Frd#": "1.08",
           "DDFF": "2622",
           "RH%": "91",
@@ -2286,11 +5397,20 @@
           "700_RH%": "40",
           "850T_(C)": "-6.1",
           "QPF_(in)": "0.00"
+=======
+          "Frd#": "0.91",
+          "DDFF": "2616",
+          "RH%": "87",
+          "700_RH%": "42",
+          "850T_(C)": "-6.0",
+          "QPF_(in)": "0.01"
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
         },
         {
           "Day": "Wed",
           "Date": "12/09",
           "Time": "06Z",
+<<<<<<< HEAD
           "Frd#": "1.01",
           "DDFF": "2617",
           "RH%": "92",
@@ -2319,11 +5439,20 @@
           "700_RH%": "36",
           "850T_(C)": "-6.1",
           "QPF_(in)": "0.00"
+=======
+          "Frd#": "0.88",
+          "DDFF": "2615",
+          "RH%": "88",
+          "700_RH%": "42",
+          "850T_(C)": "-5.8",
+          "QPF_(in)": "0.02"
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
         },
         {
           "Day": "Wed",
           "Date": "12/09",
           "Time": "09Z",
+<<<<<<< HEAD
           "Frd#": "0.94",
           "DDFF": "2518",
           "RH%": "95",
@@ -2350,6 +5479,12 @@
           "DDFF": "2621",
           "RH%": "93",
           "700_RH%": "40",
+=======
+          "Frd#": "0.86",
+          "DDFF": "2716",
+          "RH%": "90",
+          "700_RH%": "45",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "850T_(C)": "-5.9",
           "QPF_(in)": "0.00"
         },
@@ -2357,6 +5492,7 @@
           "Day": "Wed",
           "Date": "12/09",
           "Time": "12Z",
+<<<<<<< HEAD
           "Frd#": "1.07",
           "DDFF": "2622",
           "RH%": "95",
@@ -2385,11 +5521,20 @@
           "700_RH%": "53",
           "850T_(C)": "-6.3",
           "QPF_(in)": "0.00"
+=======
+          "Frd#": "0.78",
+          "DDFF": "2719",
+          "RH%": "96",
+          "700_RH%": "49",
+          "850T_(C)": "-5.9",
+          "QPF_(in)": "0.02"
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
         },
         {
           "Day": "Wed",
           "Date": "12/09",
           "Time": "15Z",
+<<<<<<< HEAD
           "Frd#": "0.97",
           "DDFF": "2921",
           "RH%": "95",
@@ -2418,11 +5563,20 @@
           "700_RH%": "34",
           "850T_(C)": "-7.4",
           "QPF_(in)": "0.00"
+=======
+          "Frd#": "0.78",
+          "DDFF": "2819",
+          "RH%": "97",
+          "700_RH%": "58",
+          "850T_(C)": "-6.5",
+          "QPF_(in)": "0.02"
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
         },
         {
           "Day": "Wed",
           "Date": "12/09",
           "Time": "18Z",
+<<<<<<< HEAD
           "Frd#": "0.94",
           "DDFF": "2819",
           "RH%": "91",
@@ -2451,16 +5605,32 @@
           "700_RH%": "10",
           "850T_(C)": "-7.1",
           "QPF_(in)": "0.00"
+=======
+          "Frd#": "1.08",
+          "DDFF": "2818",
+          "RH%": "89",
+          "700_RH%": "17",
+          "850T_(C)": "-6.7",
+          "QPF_(in)": "0.03"
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
         },
         {
           "Day": "Wed",
           "Date": "12/09",
           "Time": "21Z",
+<<<<<<< HEAD
           "Frd#": "1.04",
           "DDFF": "2718",
           "RH%": "90",
           "700_RH%": "7",
           "850T_(C)": "-6.9",
+=======
+          "Frd#": "0.89",
+          "DDFF": "2716",
+          "RH%": "82",
+          "700_RH%": "9",
+          "850T_(C)": "-5.8",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         },
         {
@@ -2489,6 +5659,7 @@
           "Day": "Thu",
           "Date": "12/10",
           "Time": "00Z",
+<<<<<<< HEAD
           "Frd#": "1.18",
           "DDFF": "2620",
           "RH%": "92",
@@ -2516,12 +5687,20 @@
           "RH%": "91",
           "700_RH%": "9",
           "850T_(C)": "-6.4",
+=======
+          "Frd#": "0.76",
+          "DDFF": "2717",
+          "RH%": "78",
+          "700_RH%": "8",
+          "850T_(C)": "-5.2",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         },
         {
           "Day": "Thu",
           "Date": "12/10",
           "Time": "03Z",
+<<<<<<< HEAD
           "Frd#": "0.87",
           "DDFF": "2717",
           "RH%": "90",
@@ -2872,39 +6051,181 @@
           "RH%": "80",
           "700_RH%": "8",
           "850T_(C)": "-4.8",
+=======
+          "Frd#": "0.30",
+          "DDFF": "2713",
+          "RH%": "68",
+          "700_RH%": "7",
+          "850T_(C)": "-3.2",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         },
         {
           "Day": "Thu",
           "Date": "12/10",
           "Time": "06Z",
+<<<<<<< HEAD
           "Frd#": "0.25",
           "DDFF": "2508",
           "RH%": "67",
           "700_RH%": "17",
           "850T_(C)": "-3.4",
+=======
+          "Frd#": "0.17",
+          "DDFF": "2508",
+          "RH%": "63",
+          "700_RH%": "10",
+          "850T_(C)": "-2.6",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         },
         {
           "Day": "Thu",
           "Date": "12/10",
           "Time": "09Z",
+<<<<<<< HEAD
           "Frd#": "0.22",
           "DDFF": "2308",
           "RH%": "56",
           "700_RH%": "23",
           "850T_(C)": "-2.8",
+=======
+          "Frd#": "0.13",
+          "DDFF": "2308",
+          "RH%": "51",
+          "700_RH%": "13",
+          "850T_(C)": "-1.9",
           "QPF_(in)": "0.00"
         },
         {
           "Day": "Thu",
           "Date": "12/10",
           "Time": "12Z",
+          "Frd#": "0.04",
+          "DDFF": "2005",
+          "RH%": "47",
+          "700_RH%": "19",
+          "850T_(C)": "-1.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "15Z",
+          "Frd#": "0.02",
+          "DDFF": "1708",
+          "RH%": "47",
+          "700_RH%": "25",
+          "850T_(C)": "-2.1",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+<<<<<<< HEAD
+          "Time": "12Z",
           "Frd#": "0.05",
           "DDFF": "2005",
           "RH%": "49",
           "700_RH%": "23",
           "850T_(C)": "-2.4",
+=======
+          "Time": "18Z",
+          "Frd#": "0.02",
+          "DDFF": "1807",
+          "RH%": "51",
+          "700_RH%": "37",
+          "850T_(C)": "-1.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Thu",
+          "Date": "12/10",
+          "Time": "21Z",
+          "Frd#": "0.09",
+          "DDFF": "1707",
+          "RH%": "55",
+          "700_RH%": "70",
+          "850T_(C)": "-1.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "00Z",
+          "Frd#": "0.12",
+          "DDFF": "1708",
+          "RH%": "63",
+          "700_RH%": "78",
+          "850T_(C)": "-2.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "03Z",
+          "Frd#": "0.11",
+          "DDFF": "1706",
+          "RH%": "69",
+          "700_RH%": "81",
+          "850T_(C)": "-2.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "06Z",
+          "Frd#": "0.07",
+          "DDFF": "1704",
+          "RH%": "73",
+          "700_RH%": "86",
+          "850T_(C)": "-3.5",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "09Z",
+          "Frd#": "0.04",
+          "DDFF": "3501",
+          "RH%": "79",
+          "700_RH%": "94",
+          "850T_(C)": "-3.9",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "12Z",
+          "Frd#": "0.02",
+          "DDFF": "3506",
+          "RH%": "75",
+          "700_RH%": "94",
+          "850T_(C)": "-3.8",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "15Z",
+          "Frd#": "0.09",
+          "DDFF": "3406",
+          "RH%": "77",
+          "700_RH%": "93",
+          "850T_(C)": "-4.3",
+          "QPF_(in)": "0.00"
+        },
+        {
+          "Day": "Fri",
+          "Date": "12/11",
+          "Time": "18Z",
+          "Frd#": "0.37",
+          "DDFF": "3210",
+          "RH%": "85",
+          "700_RH%": "72",
+          "850T_(C)": "-5.3",
+>>>>>>> 8ed5fbb (modified:   reports/gfs_extended_central_greens.html)
           "QPF_(in)": "0.00"
         },
         {
