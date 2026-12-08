@@ -14,9 +14,9 @@ LOGGER = logging.getLogger(__name__)
 SECTORS = {
     "Northern_Greens": {"LAT_MIN": 44.4, "LAT_MAX": 45.0, "LON_MIN": -72.9, "LON_MAX": -72.5},
     "Central_Greens": {"LAT_MIN": 44.0, "LAT_MAX": 44.4, "LON_MIN": -73.0, "LON_MAX": -72.75},
-    "Southern_Greens": {"LAT_MIN": 43.1, "LAT_MAX": 44.0, "LON_MIN": -73.05, "LON_MAX": -72.65},
+    "Southern_Greens": {"LAT_MIN": 43.3, "LAT_MAX": 44.0, "LON_MIN": -73.05, "LON_MAX": -72.70},
 }
-BARRIER_HEIGHT_M = 1050.0
+BARRIER_HEIGHT_M = 1070.0
 ORTHOGONAL_DIR_DEG = 270.0
 FALLBACK_CYCLE = "2026-11-15 12:00"
 
